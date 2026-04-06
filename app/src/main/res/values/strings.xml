@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">DopaSense</string>
+    <string name="accessibility_description">DopaSense uses this to mindfully track screen time limits in the background.</string>
+</resources>
